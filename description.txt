@@ -1,0 +1,20 @@
+Pocket Calamity QoL - Official Calamity Mod companion addon for Pocket QoL, designed specifically for mobile players on tML Pocket Launcher (Android) and desktop.
+
+Requires: Pocket QoL (and Calamity Mod for Calamity features).
+Every feature is 100% toggleable in Mod Configuration:
+- Calamity Structure & Lab Detector: Progressive one-time world scan with arrows pointing to Draedon's Arsenal Labs, Sky Planetoids, Unlooted Calamity Shrines, and Abyss Treasure Chests.
+- Calamity Ore & Crystal Detector + Special VeinMiner: Directional arrows to Calamity ores & crystals (Aerialite, Cryonic, Charred, Perennial, Scoria, Astral, Exodium, Uelibloom, Auric, Sea Prism, Lumenyl) plus VeinMiner support for non-standard crystals.
+- Calamity Rare Creature & Mini-Boss Detector + No-Despawn: Chat alerts, arrows, and anti-despawn for ???/Anahita, Cnidrion, Giant Clam, Cloud/Earth Elemental, Reaper Shark, Colossal Squid, Eidolon Wyrm, Great Sand Shark, Plaguebringer, Mauler, and Nuclear Terror.
+- 7 Movable Mobile HUD Action Buttons (editable in Pocket Launcher Edit UI -> Mod UI):
+  1) Rage Button (glows at 100%, live % display)
+  2) Adrenaline Button (glows at 100%, live % display)
+  3) One-Tap Dash Button (Calamity + vanilla directional dash)
+  4) Normality Relocator / Rod of Harmony / Rod of Discord Button
+  5) Calamity Armor Set Bonus Button
+  6) Calamity Accessory Ability Button (fires equipped Accessory1..7 keybinds)
+  7) Weapon / Held Item Ability Button (Calamity HeldItem keybind + Right-Click Alt-Use)
+- Boss Combat & Rogue Stealth QoL: Optional Auto-Activate Rage/Adrenaline/Set Bonus on bosses, plus Rogue Stealth Strike Helper (waits for 100% Stealth before firing).
+- Calamity Prefixes in Choose Reforge: Adds Calamity's top Rogue weapon prefixes (Flawless, Hefty, Mighty, Lethal, Serrated...) and Calamity accessory prefixes (Silent, Dauntless, Invigorating, Friendly) at the Goblin Tinkerer.
+- Abyss Low-Breath Warning & No-Wait Post-Boss Respawn: Pulsing cyan breath vignette + alert sound in the Abyss, and faster boss retry respawns.
+
+Author: SunKing (zantod_)

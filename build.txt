@@ -1,0 +1,8 @@
+displayName = Pocket Calamity QoL
+author = SunKing (zantod_)
+version = 0.1.0
+side = Both
+modReferences = PocketQoL
+weakReferences = CalamityMod
+sortAfter = PocketQoL, CalamityMod
+buildIgnore = scripts/*, dist/*, README.md, *.csproj, .vs/*, bin/*, obj/*

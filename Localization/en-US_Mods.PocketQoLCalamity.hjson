@@ -1,0 +1,160 @@
+Configs: {
+	CalamityQoLConfig: {
+		DisplayName: Pocket Calamity QoL
+
+		Headers: {
+			Structures: Calamity Structure & Lab Detector
+			Ores: Calamity Ore Detector & Crystal VeinMiner
+			RareCreatures: Calamity Rare Creature & Mini-Boss Detector
+			HudButtons: Mobile HUD Action Buttons (Edit UI -> Mod UI)
+			Combat: Boss Combat & Rogue Stealth QoL
+			Reforge: Calamity Reforge Picker Extension
+			Survival: Abyss Survival & Fast Boss Respawn
+		}
+
+		StructureDetectorEnabled: {
+			Label: Enable Calamity Structure Detector
+			Tooltip: Scans the world once on load and shows directional arrows pointing to Calamity structures.
+		}
+
+		DetectArsenalLabs: {
+			Label: Detect Draedon's Arsenal Labs
+			Tooltip: Cyan arrow pointing to the nearest Bio-center / Arsenal Lab.
+		}
+
+		DetectPlanetoids: {
+			Label: Detect Planetoids
+			Tooltip: Violet arrow pointing to the nearest Sky Planetoid.
+		}
+
+		DetectCalamityShrines: {
+			Label: Detect Unlooted Calamity Shrines
+			Tooltip: Gold arrow pointing to the nearest unlooted Calamity Shrine chest (disappears once looted).
+		}
+
+		DetectAbyssChests: {
+			Label: Detect Abyss Treasure Chests
+			Tooltip: Deep blue arrow pointing to the nearest Abyss Treasure or Rusty Chest.
+		}
+
+		CalamityOreDetector: {
+			Label: Enable Calamity Ore & Crystal Detector
+			Tooltip: Shows a directional arrow with name and distance to nearby Calamity ores and crystals (Aerialite, Cryonic, Charred, Perennial, Scoria, Astral, Exodium, Uelibloom, Auric, Sea Prism, Lumenyl).
+		}
+
+		OreScanRangeTiles: {
+			Label: Ore Scan Range (Tiles)
+			Tooltip: Radius in tiles around the player to scan for Calamity ores.
+		}
+
+		SpecialCrystalVeinMiner: {
+			Label: VeinMiner for Calamity Crystals
+			Tooltip: Extends Pocket QoL's VeinMiner to special Calamity crystals (Sea Prism, Lumenyl, Exodium) not covered by vanilla ore sets.
+		}
+
+		CalamityRareDetector: {
+			Label: Calamity Rare & Mini-Boss Arrows
+			Tooltip: Shows directional arrows to active Calamity rare spawns and mini-bosses (???/Anahita, Cnidrion, Giant Clam, Cloud/Earth Elemental, Reaper Shark, Colossal Squid, Eidolon Wyrm, Great Sand Shark, Plaguebringer, Mauler, Nuclear Terror).
+		}
+
+		CalamityRareChatAlert: {
+			Label: Rare / Mini-Boss Chat Alert
+			Tooltip: Sends a chat notification whenever a tracked Calamity rare creature or mini-boss spawns nearby.
+		}
+
+		PreventCalamityRareDespawn: {
+			Label: Prevent Calamity Rare Despawn
+			Tooltip: Prevents tracked Calamity rare spawns and mini-bosses from despawning off-screen until killed or you die.
+		}
+
+		ShowRageButton: {
+			Label: Show Rage Button
+			Tooltip: Movable 1-tap HUD button to activate Rage (glows red at 100%). Move & resize in Pocket Launcher's Edit UI -> Mod UI.
+		}
+
+		ShowAdrenalineButton: {
+			Label: Show Adrenaline Button
+			Tooltip: Movable 1-tap HUD button to activate Adrenaline (glows cyan at 100%). Move & resize in Edit UI -> Mod UI.
+		}
+
+		ShowDashButton: {
+			Label: Show One-Tap Dash Button
+			Tooltip: Movable 1-tap directional Dash button (supports Calamity shield/armor dashes and vanilla dashes without double-tapping).
+		}
+
+		ShowRelocatorButton: {
+			Label: Show Normality Relocator / Rod Button
+			Tooltip: Movable 1-tap teleport button for Normality Relocator, Rod of Harmony, or Rod of Discord (auto-hides if you don't carry one).
+		}
+
+		ShowSetBonusButton: {
+			Label: Show Armor Set Bonus Button
+			Tooltip: Movable 1-tap button to trigger Calamity armor active Set Bonuses (Auric Tesla, Silva, God Slayer, Bloodflare, Tarragon, Reaver, etc.).
+		}
+
+		ShowAccessoryAbilityButton: {
+			Label: Show Accessory Ability Button
+			Tooltip: Movable 1-tap button that activates equipped Calamity Accessory Ability keybinds (Ascendant Insignia, The Transformer, etc.).
+		}
+
+		ShowWeaponAbilityButton: {
+			Label: Show Weapon / Held Item Ability Button
+			Tooltip: Movable 1-tap button that fires Calamity's Held Item keybind and weapon Right-Click / Alt-Function abilities (Ark of the Cosmos, Exoblade, Biome Blade, etc.).
+		}
+
+		HudButtonScale: {
+			Label: HUD Button Base Scale
+			Tooltip: Default size multiplier for Pocket Calamity QoL HUD buttons (also individually resizable in Edit UI -> Mod UI).
+		}
+
+		AutoActivateRage: {
+			Label: Auto-Activate Rage on Bosses
+			Tooltip: Automatically activates Rage when it reaches 100% during an active boss fight.
+		}
+
+		AutoActivateAdrenaline: {
+			Label: Auto-Activate Adrenaline on Bosses
+			Tooltip: Automatically activates Adrenaline when it reaches 100% during an active boss fight.
+		}
+
+		AutoArmorSetBonus: {
+			Label: Auto-Trigger Armor Set Bonus on Bosses
+			Tooltip: Automatically triggers your Calamity Armor Set Bonus keybind periodically during active boss fights.
+		}
+
+		RogueStealthStrikeHelper: {
+			Label: Rogue Stealth Strike Helper
+			Tooltip: While wearing Rogue armor and holding a Rogue weapon, waits until Rogue Stealth reaches 100% before firing so every shot is a Stealth Strike.
+		}
+
+		CalamityReforgePrefixes: {
+			Label: Calamity Prefixes in Choose Reforge
+			Tooltip: Adds a Calamity Prefixes panel at the Goblin Tinkerer for Rogue weapons (Flawless, Hefty, Mighty, Lethal, Serrated...) and Calamity accessories (Silent, Dauntless, Invigorating, Friendly).
+		}
+
+		AbyssBreathWarning: {
+			Label: Enable Abyss Low-Breath Warning
+			Tooltip: Pulses a cyan warning vignette along screen edges when your breath drops critically low in the Abyss.
+		}
+
+		AbyssBreathPercent: {
+			Label: Abyss Warning Breath (%)
+			Tooltip: Triggers the Abyss low-breath warning at or below this breath percentage.
+		}
+
+		AbyssBreathSound: {
+			Label: Abyss Low-Breath Sound
+			Tooltip: Plays an alert sound when entering critical breath in the Abyss.
+		}
+
+		FastPostBossRespawn: {
+			Label: No-Wait Post-Boss Respawn
+			Tooltip: Shortens your respawn timer once no boss is currently active so retrying Revengeance/Death Mode bosses is much faster.
+		}
+
+		PostBossRespawnSeconds: {
+			Label: Post-Boss Respawn Delay (Seconds)
+			Tooltip: Maximum respawn wait time in seconds when no boss is active (0 = nearly instant).
+		}
+	}
+}
